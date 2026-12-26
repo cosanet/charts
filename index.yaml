@@ -2,6 +2,21 @@ apiVersion: v1
 entries:
   cosanet:
   - apiVersion: v2
+    appVersion: 1.1.0
+    created: "2026-12-26T13:53:24.028426831Z"
+    description: Deploy cosanet with appropriate service account and read permissions
+    digest: d2b5cdb2fc63df5f611adda10d833b5ca4cce76cecc307540a359c79bde21123
+    home: https://github.com/cosanet
+    icon: https://raw.githubusercontent.com/cosanet/cosanet/master/logo/cosanet_logo.svg
+    name: cosanet
+    sources:
+    - https://github.com/cosanet/cosanet
+    - https://github.com/cosanet/charts
+    type: application
+    urls:
+    - cosanet-1.1.0.tgz
+    version: 1.1.0
+  - apiVersion: v2
     appVersion: 1.0.2
     created: "2026-12-26T12:19:32.729419405Z"
     description: Deploy cosanet with appropriate service account and read permissions
@@ -46,4 +61,4 @@ entries:
     urls:
     - cosanet-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-26T12:19:32.729452927Z"
+generated: "2026-12-26T13:53:24.028443993Z"

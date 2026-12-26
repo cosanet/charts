@@ -15,7 +15,7 @@ This repository contains the Helm chart for deploying Cosanet on Kubernetes.
 
 ```bash
 helm repo add cosanet https://cosanet.github.io/charts
-helm install cosanet cosanet
+helm install cosanet cosanet/cosanet
 ```
 
 ## Configuration

@@ -10,7 +10,7 @@ icon: https://raw.githubusercontent.com/cosanet/cosanet/master/logo/cosanet_logo
 
 type: application
 
-version: 1.0.0
+version: 1.0.2
 
 # Cosanet version
-appVersion: "1.0.0"
+appVersion: "1.0.2"
